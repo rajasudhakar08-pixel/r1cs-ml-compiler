@@ -4,7 +4,11 @@
 
 All constraints are over the BN254 scalar field:
 
-`P = 21888242871839275222246405745257275088696311157297823662689037894645226208583`
+`P = 21888242871839275222246405745257275088548364400416034343698204186575808495617`
+
+(This is the BN254 scalar field `Fr`, equal to `py_ecc.bn128.curve_order`. An
+earlier version used the base field `Fq`, which broke Groth16 coefficient
+arithmetic — fixed in 0.3.1.)
 
 Witness variable `w[0]` is the constant `1`. Negative integer coefficients are
 stored modulo `P`.

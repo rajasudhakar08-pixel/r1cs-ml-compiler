@@ -12,7 +12,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-P = 21888242871839275222246405745257275088696311157297823662689037894645226208583
+# BN254 scalar field (Fr = bn128 curve order). Do NOT use the base field Fq here:
+# Groth16 arithmetic happens in Fr, so R1CS coefficients must be reduced mod Fr.
+P = 21888242871839275222246405745257275088548364400416034343698204186575808495617
 ONE_VAR = 0
 
 LinearComb = dict[int, int]
