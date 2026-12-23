@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r1cs-ml-compiler"
+version = "0.3.0"
+description = "Compile small fixed-point ONNX MLPs into R1CS constraint systems over BN254"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "r1cs-ml-compiler contributors" }]
+keywords = ["zkml", "r1cs", "zero-knowledge", "onnx", "verifiable-ai"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.24", "onnx>=1.15", "click>=8.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "onnxruntime>=1.17"]
+
+[project.scripts]
+r1cs-ml = "r1cs_ml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
