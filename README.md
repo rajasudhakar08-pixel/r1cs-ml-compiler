@@ -1,6 +1,6 @@
 # r1cs-ml-compiler
 
-[![CI](https://github.com/OWNER/r1cs-ml-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/r1cs-ml-compiler/actions/workflows/ci.yml)
+[![CI](https://github.com/rajasudhakar08-pixel/r1cs-ml-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/rajasudhakar08-pixel/r1cs-ml-compiler/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -9,8 +9,8 @@ Compile a small fixed-point ONNX neural network into an **R1CS constraint system
 over the BN254 scalar field, with witness generation and constraint checking.
 
 This is the third project in a series where I work my way up to verifiable AI.
-The first two were a [finite-field learning log](https://github.com/OWNER/zkml-field-notes)
-and an [int8 quantization playground](https://github.com/OWNER/onnx-int8-playground).
+The first two were a [finite-field learning log](https://github.com/rajasudhakar08-pixel/zkml-field-notes)
+and an [int8 quantization playground](https://github.com/rajasudhakar08-pixel/onnx-int8-playground).
 Here I finally stop sketching and produce real constraints you can hand to a
 SNARK prover.
 
@@ -67,7 +67,7 @@ print(circuit.stats)
 `circuit.json` contains the full sparse R1CS rows, variable count, output
 variable indices, quantized weights, and a SHA-256 digest of the model. It is
 the input format used by
-[groth16-ml-prover](https://github.com/OWNER/groth16-ml-prover).
+[groth16-ml-prover](https://github.com/rajasudhakar08-pixel/groth16-ml-prover).
 
 ## Measured tradeoff
 
